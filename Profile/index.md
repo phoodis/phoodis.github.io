@@ -5,6 +5,6 @@
 - ชื่อเล่น: Nine
 
 ## รูปภาพ
-![รูปของฉัน](my-photo.jpg)
+![Nubcat](https://media.tenor.com/7og-D8eDYh8AAAAj/nubcat-iwanttocatyou.gif)
 
 [← กลับหน้าหลัก](/)
