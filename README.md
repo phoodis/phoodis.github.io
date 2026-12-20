@@ -10,7 +10,7 @@
 ### 2. Int'l Computer Security Day
 *อธิบายคำศัพท์ด้านความมั่นคงปลอดภัย พร้อมนิยาม คำแปล และตัวอย่างการใช้งาน*
 
-- ลิงก์ส่งงาน: [Decryption](https://phoodis.github.io/Decryption/)
+- ลิงก์ส่งงาน: [Decryption](https://phoodis.github.io/Decryption)
 
 
 ### 3.[ X’Mas & NY 2027 Card ] - Steganography
