@@ -18,4 +18,4 @@
 - ลิงก์ส่งงาน: [Christmas Postcard](https://phoodis.github.io/Steg)
 
 ### 4. Integrity Checking in Linux
-- ลิงก์ส่งงาน: [picture](https://phoodis.github.io/Intrgrity-Checking)
+- ลิงก์ส่งงาน: [picture](https://phoodis.github.io/Integrity-Checking)
