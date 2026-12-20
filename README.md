@@ -15,4 +15,4 @@
 
 ### 3.[ X’Mas & NY 2027 Card ] - Steganography
 
-ลิงก์ส่งงาน: [My Profile](/Steg.md/)
+ลิงก์ส่งงาน: [Chistmas Postcard](/Steg.md/)
