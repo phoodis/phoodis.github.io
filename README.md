@@ -29,4 +29,4 @@
 
 ### กลุ่ม Business
 ### Security Controls in Daily Life
-- ลิงก์: [Encryption](https://phoodis.github.io/Smoke_Detectors) & [Decryption](https://phoodis.github.io/Encryption)
+- ลิงก์: [Smoke_Detectors](https://phoodis.github.io/Smoke_Detectors) & [Encryption](https://phoodis.github.io/Encryption)
