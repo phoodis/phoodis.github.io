@@ -24,3 +24,9 @@
 *สร้าง user บน Linux Server แล้ว SSH เข้าใช้งานพร้อมกัน*
 
 - ลิงก์ส่งงาน: [Let's Collab](https://phoodis.github.io/Lets-collab)
+
+## งานอื่น ๆ ใน Class เรียน
+
+### กลุ่ม Business
+### Security Controls in Daily Life
+- ลิงก์: [Encryption](https://phoodis.github.io/Smoke_Detectors) & [Decryption](https://phoodis.github.io/Encryption)
